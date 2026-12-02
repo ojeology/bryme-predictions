@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { Search, Layers, ShieldCheck, ClipboardCheck, Flame, Scale } from 'lucide-react';
+import { Search, Layers, ShieldCheck, ClipboardCheck, Flame } from 'lucide-react';
 import { GROUND_ZERO } from './data/groundZeroData';
 import ArbScannerView from './arbs/ArbScannerView';
 import CommandCenterView from './groundzero/CommandCenterView';
@@ -57,7 +57,9 @@ function parseRoute(hashStr) {
     return { view: 'leagues', day: 'all', league: 'all' };
   }
   if (clean.startsWith('/vault')) return { view: 'vault' };
-  if (clean.startsWith('/arbs')) return { view: 'arbs' };
+  // the arb lab is kept away from the front door, at its own address.
+  // /arbs still answers, so a link saved before the move does not break.
+  if (clean.startsWith('/lab') || clean.startsWith('/arbs')) return { view: 'arbs' };
   if (clean.startsWith('/referees')) return { view: 'ledger', tab: 'referees' };
   if (clean.startsWith('/retrain')) return { view: 'ledger', tab: 'retrain' };
   if (clean.startsWith('/ledger') || clean.startsWith('/whynot') || clean.startsWith('/calculator') || clean.startsWith('/uefa')) {
@@ -117,7 +119,6 @@ export default function App() {
     { id: 'leagues', label: 'Weekend by League', compactLabel: 'Leagues', to: '/leagues', icon: Layers },
     { id: 'vault', label: '100% Vault & Teams', compactLabel: 'Vault', to: '/vault', icon: ShieldCheck },
     { id: 'ledger', label: 'Results & Referees', compactLabel: 'Results', to: '/ledger', icon: ClipboardCheck },
-    { id: 'arbs', label: 'Arb Scanner', compactLabel: 'Arb Scanner', to: '/arbs', icon: Scale },
   ];
 
   const activeNav = route.view === 'team' ? 'vault' : route.view;
