@@ -277,7 +277,6 @@ export function normalizeQuote(quote, index = 0) {
     id: quote.id || `quote-${index + 1}`,
     eventId: String(quote.eventId || normalizeText(event).replace(/ /g, '-')).trim(),
     event,
-    sport: String(quote.sport || 'other').trim(),
     competition: String(quote.competition || quote.league || '').trim(),
     startsAt: quote.startsAt || quote.kickoff || null,
     marketKey: String(quote.marketKey || normalizeText(market).replace(/ /g, '-')).trim(),
