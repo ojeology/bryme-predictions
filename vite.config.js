@@ -1,20 +1,10 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import { arbApiPlugin } from './arb/vitePlugin.js';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), arbApiPlugin()],
+  plugins: [react()],
   base: './', // Universal relative base: works on GitHub Pages, Render, Netlify, and Vercel
-  build: {
-    rollupOptions: {
-      output: {
-        manualChunks(id) {
-          if (id.includes('src/lib/arbitrage')) return 'arb-core';
-        },
-      },
-    },
-  },
   server: {
     host: '0.0.0.0',
     port: 5173,

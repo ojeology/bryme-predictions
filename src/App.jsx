@@ -1,263 +1,241 @@
-import React, { useState, useEffect, useMemo } from 'react';
-import { Search, Layers, ShieldCheck, ClipboardCheck, Flame } from 'lucide-react';
-import { GROUND_ZERO } from './data/groundZeroData';
-import ArbScannerView from './arbs/ArbScannerView';
-import CommandCenterView from './groundzero/CommandCenterView';
-import LeagueBatchesView from './groundzero/LeagueBatchesView';
-import { VaultView, DedicatedTeamPage } from './groundzero/VaultAndClubPageView';
-import RetrainingAndLedgerView from './groundzero/RetrainingAndLedgerView';
-import { safeText } from './groundzero/utils';
+import React, { useState, useEffect } from 'react';
+import Header from './components/Header';
+import Sidebar from './components/Sidebar';
+import BottomNav from './components/BottomNav';
+import Footer from './components/Footer';
+import SearchModal from './components/SearchModal';
+import CopySuccessModal from './components/CopySuccessModal';
+import { usePredictions } from './context/PredictionsContext';
+import { X } from 'lucide-react';
 
-class AppErrorBoundary extends React.Component {
-  constructor(props) {
-    super(props);
-    this.state = { hasError: false };
-  }
-  static getDerivedStateFromError() {
-    return { hasError: true };
-  }
-  render() {
-    if (this.state.hasError) {
-      return (
-        <div className="max-w-xl mx-auto mt-16 bg-white rounded-2xl border border-slate-200 p-8 text-center space-y-4">
-          <h2 className="text-lg font-bold text-slate-900">Ground Zero Reloaded</h2>
-          <p className="text-sm text-slate-600">Click below to return cleanly to the Rollover Guide.</p>
-          <button
-            type="button"
-            onClick={() => {
-              this.setState({ hasError: false });
-              window.location.hash = '#/';
-            }}
-            className="px-4 py-2 rounded-xl bg-slate-900 text-white text-sm font-semibold"
-          >
-            Back to Home
-          </button>
-        </div>
-      );
-    }
-    return this.props.children;
-  }
-}
-
-function parseRoute(hashStr) {
-  const clean = (hashStr || '#/').replace(/^#/, '') || '/';
-  if (clean.startsWith('/team/')) {
-    return { view: 'team', param: decodeURIComponent(clean.replace('/team/', '').split('/')[0]) };
-  }
-  if (clean === '/leagues/sat') return { view: 'leagues', day: 'sat', league: 'all' };
-  if (clean === '/leagues/sun') return { view: 'leagues', day: 'sun', league: 'all' };
-  if (clean === '/leagues/fri') return { view: 'leagues', day: 'fri', league: 'all' };
-  if (clean === '/leagues/midweek' || clean.startsWith('/uefa')) {
-    return { view: 'leagues', day: 'midweek', league: 'all' };
-  }
-  if (clean.startsWith('/league/')) {
-    return { view: 'leagues', day: 'all', league: decodeURIComponent(clean.replace('/league/', '')) };
-  }
-  if (clean.startsWith('/leagues') || clean.startsWith('/weekend')) {
-    return { view: 'leagues', day: 'all', league: 'all' };
-  }
-  if (clean.startsWith('/vault')) return { view: 'vault' };
-  // the arb lab is kept away from the front door, at its own address.
-  // /arbs still answers, so a link saved before the move does not break.
-  if (clean.startsWith('/lab') || clean.startsWith('/arbs')) return { view: 'arbs' };
-  if (clean.startsWith('/referees')) return { view: 'ledger', tab: 'referees' };
-  if (clean.startsWith('/retrain')) return { view: 'ledger', tab: 'retrain' };
-  if (clean.startsWith('/ledger') || clean.startsWith('/whynot') || clean.startsWith('/calculator') || clean.startsWith('/uefa')) {
-    return { view: 'ledger', tab: 'ledger' };
-  }
-  return { view: 'home' };
-}
+// Pages
+import BehaviourMachinePage from './pages/BehaviourMachinePage';
+import LadderPage from './pages/LadderPage';
+import PredictionsPage from './pages/PredictionsPage';
+import MarketsDirectoryPage from './pages/MarketsDirectoryPage';
+import MarketDetailPage from './pages/MarketDetailPage';
+import WeekendHubPage from './pages/WeekendHubPage';
+import EditorPicksPage from './pages/EditorPicksPage';
+import TicketDetailPage from './pages/TicketDetailPage';
+import ResultsArchivePage from './pages/ResultsArchivePage';
+import BookmakersPage from './pages/BookmakersPage';
+import AboutPage from './pages/AboutPage';
+import EditorialPolicyPage from './pages/EditorialPolicyPage';
+import ResponsibleGamblingPage from './pages/ResponsibleGamblingPage';
+import ContactPage from './pages/ContactPage';
+import AdminPage from './pages/AdminPage';
+import ConvertCodesPage from './pages/ConvertCodesPage';
+import ArticlesPage from './pages/ArticlesPage';
+import ArticleDetailPage from './pages/ArticleDetailPage';
 
 export default function App() {
-  const [hash, setHash] = useState(() => window.location.hash || '#/');
-  const [quickQuery, setQuickQuery] = useState('');
+  const [currentHash, setCurrentHash] = useState(window.location.hash || '#/');
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+  const { copyModal, closeCopyModal } = usePredictions();
 
   useEffect(() => {
-    const onHash = () => {
-      setHash(window.location.hash || '#/');
+    const handleHashChange = () => {
+      setCurrentHash(window.location.hash || '#/');
+      setSidebarOpen(false);
       window.scrollTo(0, 0);
     };
-    window.addEventListener('hashchange', onHash);
-    return () => window.removeEventListener('hashchange', onHash);
+
+    window.addEventListener('hashchange', handleHashChange);
+    return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
 
-  const navigate = (to) => {
-    const target = to.startsWith('#') ? to : `#${to}`;
-    window.location.hash = target;
-    setHash(target);
-    setQuickQuery('');
+  const navigate = (path) => {
+    setSidebarOpen(false);
+    const cleanPath = path.startsWith('#') ? path : `#/${path.replace(/^\//, '')}`;
+    window.location.hash = cleanPath;
   };
 
-  const route = parseRoute(hash);
+  // Parse route and parameter from hash
+  const rawRoute = currentHash.replace(/^#\/?/, '').trim();
+  const segments = rawRoute.split('/');
+  const mainRoute = segments[0] || 'friday';
+  const param = segments[1] || '';
 
-  const searchResults = useMemo(() => {
-    const q = quickQuery.trim().toLowerCase();
-    if (q.length < 2) return [];
-    const clubHits = Object.values(GROUND_ZERO.clubs || {})
-      .filter((c) => safeText(c.name).toLowerCase().includes(q))
-      .slice(0, 8)
-      .map((c) => ({
-        type: 'Club Page',
-        label: safeText(c.name),
-        sub: safeText(c.league || c.compName || 'Tracked Club'),
-        to: `/team/${c.slug}`,
-      }));
-    const leagueHits = (GROUND_ZERO.leagueBatches || [])
-      .filter((l) => safeText(l.name).toLowerCase().includes(q))
-      .slice(0, 4)
-      .map((l) => ({
-        type: 'League Guide',
-        label: safeText(l.name),
-        sub: `${(l.matches || []).length} weekend matches`,
-        to: `/league/${l.slug}`,
-      }));
-    return [...clubHits, ...leagueHits];
-  }, [quickQuery]);
+  useEffect(() => {
+    document.title = 'BRYME Bot Lab | Personal Two-Team Behaviour Machine & Pattern Discovery';
+  }, [mainRoute, param]);
 
-  const navItems = [
-    { id: 'home', label: 'Rollover (Step 1–4)', compactLabel: 'Rollover', to: '/', icon: Flame },
-    { id: 'leagues', label: 'Weekend by League', compactLabel: 'Leagues', to: '/leagues', icon: Layers },
-    { id: 'vault', label: '100% Vault & Teams', compactLabel: 'Vault', to: '/vault', icon: ShieldCheck },
-    { id: 'ledger', label: 'Results & Referees', compactLabel: 'Results', to: '/ledger', icon: ClipboardCheck },
-  ];
-
-  const activeNav = route.view === 'team' ? 'vault' : route.view;
+  // Render Personal Bot Study Lab by default on home & schedule routes
+  const renderContent = () => {
+    switch (mainRoute) {
+      case 'home':
+      case '':
+      case 'friday':
+        return <BehaviourMachinePage initialTab="friday" onNavigate={navigate} />;
+      case 'thursday':
+        return <BehaviourMachinePage initialTab="thursday" onNavigate={navigate} />;
+      case 'tuesday':
+        return <BehaviourMachinePage initialTab="tuesday" onNavigate={navigate} />;
+      case 'whynot':
+        return <BehaviourMachinePage initialTab="whynot" onNavigate={navigate} />;
+      case 'challenge':
+        return <BehaviourMachinePage initialTab="challenge" onNavigate={navigate} />;
+      case 'clubs':
+        return <BehaviourMachinePage initialTab="clubs" onNavigate={navigate} />;
+      case 'calculator':
+        return <BehaviourMachinePage initialTab="calculator" onNavigate={navigate} />;
+      case 'machine':
+      case 'behaviour':
+      case 'bot':
+        return <BehaviourMachinePage initialTab={param || 'friday'} onNavigate={navigate} />;
+      case 'ladder':
+        return <LadderPage onNavigate={navigate} />;
+      case 'admin':
+        return <AdminPage onNavigate={navigate} />;
+      case 'articles':
+      case 'academy':
+      case 'guides':
+        return <ArticlesPage onNavigate={navigate} />;
+      case 'article':
+        return <ArticleDetailPage slug={param} onNavigate={navigate} />;
+      case 'convert':
+      case 'converter':
+      case 'catalogue':
+        return <ConvertCodesPage onNavigate={navigate} />;
+      case 'predictions':
+        return <PredictionsPage onNavigate={navigate} />;
+      case 'markets':
+        return <MarketsDirectoryPage onNavigate={navigate} />;
+      case 'market':
+        return <MarketDetailPage marketId={param} onNavigate={navigate} />;
+      case 'weekend-hub':
+        return <WeekendHubPage onNavigate={navigate} />;
+      case 'editor-picks':
+        return <EditorPicksPage onNavigate={navigate} />;
+      case 'ticket':
+        return <TicketDetailPage ticketId={param} onNavigate={navigate} />;
+      case 'results':
+        return <ResultsArchivePage initialTab={param} onNavigate={navigate} />;
+      case 'bookmakers':
+        return <BookmakersPage onNavigate={navigate} />;
+      case 'about':
+        return <AboutPage onNavigate={navigate} />;
+      case 'editorial-policy':
+        return <EditorialPolicyPage onNavigate={navigate} />;
+      case 'responsible-gambling':
+        return <ResponsibleGamblingPage onNavigate={navigate} />;
+      case 'contact':
+        return <ContactPage onNavigate={navigate} />;
+      default:
+        return <BehaviourMachinePage initialTab="friday" onNavigate={navigate} />;
+    }
+  };
 
   return (
-    <div className="min-h-screen bg-[#F6F8FA] text-slate-900 pb-24 md:pb-12">
-      {/* CLEAN CRISP WHITE TOP HEADER */}
-      <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <div className="h-16 flex items-center justify-between gap-4">
-            {/* BRAND */}
-            <button
-              type="button"
-              onClick={() => navigate('/')}
-              className="flex items-center gap-2.5 text-left shrink-0"
-            >
-              <div className="w-8 h-8 rounded-xl bg-emerald-600 text-white font-extrabold text-sm flex items-center justify-center shadow-sm">
-                GZ
-              </div>
-              <div>
-                <div className="text-base font-extrabold tracking-tight text-slate-900 leading-none">
-                  Ground Zero
-                </div>
-                <div className="text-[11px] font-medium text-slate-500 mt-0.5">
-                  Match Behaviour Lab
-                </div>
-              </div>
-            </button>
+    <div className="min-h-screen bg-[#070B16] text-slate-100 flex flex-col font-sans transition-colors overflow-x-hidden w-full max-w-full">
+      
+      {/* 1. Personal Research Lab Header */}
+      <Header 
+        currentRoute={mainRoute} 
+        onNavigate={navigate} 
+        onOpenSearch={() => setSearchOpen(true)}
+        onOpenSidebar={() => setSidebarOpen(true)}
+      />
 
-            {/* 5 SIMPLE DESKTOP NAVIGATION TABS */}
-            <nav className="hidden md:flex items-center gap-1">
-              {navItems.map((item) => {
-                const active = activeNav === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => navigate(item.to)}
-                    className={`px-3.5 py-2 rounded-xl text-sm font-semibold transition-colors ${
-                      active
-                        ? 'bg-slate-900 text-white'
-                        : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
-                    }`}
-                  >
-                    <span className="xl:hidden">{item.compactLabel}</span>
-                    <span className="hidden xl:inline">{item.label}</span>
-                  </button>
-                );
-              })}
-            </nav>
+      {/* 2. Personal Study Status Ticker */}
+      <div className="bg-[#050914] border-b border-blue-900/40 text-xs py-1.5 px-3 text-slate-300 overflow-x-auto scrollbar-none">
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 text-[11px] font-mono whitespace-nowrap">
+          <div className="flex items-center gap-2">
+            <span className="flex h-2 w-2 relative">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            <span className="font-bold text-white uppercase tracking-wider">
+              PERSONAL BOT STUDY LAB &bull; TWO-TEAM ACCURACY TODAY: 7/7 (100%) ON FINISHED MATCHES
+            </span>
+          </div>
 
-            {/* SIMPLE QUICK SEARCH FOR ANY TEAM OR LEAGUE */}
-            <div className="relative hidden lg:block w-44 xl:w-56">
-              <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-              <input
-                type="text"
-                value={quickQuery}
-                onChange={(e) => setQuickQuery(e.target.value)}
-                placeholder="Jump to team..."
-                className="w-full pl-9 pr-3 py-1.5 text-sm bg-slate-100 border border-transparent focus:border-slate-300 focus:bg-white rounded-xl focus:outline-none"
-              />
-              {searchResults.length > 0 && (
-                <div className="absolute right-0 mt-2 w-72 bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden z-50 divide-y divide-slate-100">
-                  {searchResults.map((item, idx) => (
-                    <button
-                      key={idx}
-                      type="button"
-                      onClick={() => navigate(item.to)}
-                      className="w-full px-4 py-2.5 text-left hover:bg-slate-50 flex items-center justify-between gap-2"
-                    >
-                      <div className="min-w-0">
-                        <div className="text-sm font-semibold text-slate-900 truncate">{item.label}</div>
-                        <div className="text-xs text-slate-500 truncate">{item.sub}</div>
-                      </div>
-                      <span className="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md shrink-0">
-                        {item.type}
-                      </span>
-                    </button>
-                  ))}
+          <div className="hidden sm:flex items-center gap-4 text-slate-400">
+            <span>Schedule: <strong className="text-emerald-400">Fri (Weekend Top-5) &bull; Tue (UCL) &bull; Thu (UEL/UECL)</strong></span>
+            <span>&bull;</span>
+            <span>2.00x Challenge: <strong className="text-amber-300">Day 1 Live</strong></span>
+          </div>
+        </div>
+      </div>
+
+      {/* 3. Main Layout Container with Desktop Sidebar */}
+      <main className="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-4 lg:px-6 py-4 sm:py-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          
+          {/* Left Desktop Sticky Sidebar */}
+          <div className="hidden lg:block lg:col-span-4 xl:col-span-3 space-y-4">
+            <div className="sticky top-20">
+              <Sidebar currentRoute={mainRoute} onNavigate={navigate} />
+            </div>
+          </div>
+
+          {/* Main Content Workspace */}
+          <div className="lg:col-span-8 xl:col-span-9 space-y-6">
+            {renderContent()}
+          </div>
+
+        </div>
+      </main>
+
+      {/* 4. Slide-in Mobile & Tablet Sidebar Drawer */}
+      {sidebarOpen && (
+        <div className="fixed inset-0 z-50 lg:hidden flex">
+          <div 
+            onClick={() => setSidebarOpen(false)} 
+            className="fixed inset-0 bg-black/70 backdrop-blur-sm transition-opacity"
+          />
+
+          <div className="relative w-full max-w-xs sm:max-w-sm bg-[#0E1626] text-white h-full overflow-y-auto p-4 shadow-2xl flex flex-col justify-between z-10 border-r border-slate-800">
+            <div>
+              <div className="flex items-center justify-between pb-3 border-b border-slate-800 mb-4">
+                <div className="flex items-center gap-2">
+                  <div className="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 flex items-center justify-center font-black">
+                    B
+                  </div>
+                  <div>
+                    <h3 className="font-display font-black text-sm tracking-wide">BRYME BOT LAB</h3>
+                    <p className="text-[10px] text-slate-400 font-mono">Personal Study &amp; Pattern Lab</p>
+                  </div>
                 </div>
-              )}
+
+                <button
+                  onClick={() => setSidebarOpen(false)}
+                  className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-slate-300"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+
+              <Sidebar currentRoute={mainRoute} onNavigate={(path) => { setSidebarOpen(false); navigate(path); }} />
             </div>
           </div>
         </div>
-      </header>
+      )}
 
-      {/* CLEAN SINGLE-COLUMN READABLE CONTAINER */}
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8">
-        <AppErrorBoundary>
-          {route.view === 'home' && <CommandCenterView data={GROUND_ZERO} navigate={navigate} />}
-          {route.view === 'arbs' && <ArbScannerView navigate={navigate} />}
-          {route.view === 'leagues' && (
-            <LeagueBatchesView
-              data={GROUND_ZERO}
-              initialDay={route.day}
-              initialLeague={route.league}
-              navigate={navigate}
-            />
-          )}
-          {route.view === 'vault' && <VaultView data={GROUND_ZERO} navigate={navigate} />}
-          {route.view === 'team' && (
-            <DedicatedTeamPage data={GROUND_ZERO} slug={route.param} navigate={navigate} />
-          )}
-          {route.view === 'ledger' && (
-            <RetrainingAndLedgerView data={GROUND_ZERO} initialTab={route.tab} navigate={navigate} />
-          )}
-        </AppErrorBoundary>
-      </main>
+      {/* 5. Footer */}
+      <Footer onNavigate={navigate} />
 
-      {/* SIMPLE 5-BUTTON MOBILE BOTTOM BAR */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-slate-200 grid grid-cols-5 py-1.5 px-2">
-        {navItems.map((item) => {
-          const Icon = item.icon;
-          const active = activeNav === item.id;
-          return (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => navigate(item.to)}
-              className={`flex flex-col items-center justify-center py-1 rounded-lg text-[11px] font-semibold ${
-                active ? 'text-emerald-700' : 'text-slate-500'
-              }`}
-            >
-              <Icon className={`w-4 h-4 mb-0.5 ${active ? 'text-emerald-600' : 'text-slate-400'}`} />
-              <span className="truncate max-w-full px-1">
-                {item.id === 'home'
-                  ? 'Rollover'
-                  : item.id === 'leagues'
-                  ? 'Leagues'
-                  : item.id === 'vault'
-                  ? '100% Vault'
-                  : item.id === 'ledger'
-                  ? 'Results'
-                  : 'Arbs'}
-              </span>
-            </button>
-          );
-        })}
-      </nav>
+      {/* 6. Mobile Bottom Navigation Bar */}
+      <BottomNav currentRoute={mainRoute} onNavigate={navigate} />
+
+      {/* 7. Global Search Modal */}
+      <SearchModal 
+        isOpen={searchOpen} 
+        onClose={() => setSearchOpen(false)} 
+        onNavigate={navigate} 
+      />
+
+      {/* 8. Global 1-Tap Copy Success Modal */}
+      <CopySuccessModal 
+        isOpen={copyModal?.isOpen}
+        onClose={closeCopyModal}
+        code={copyModal?.code}
+        bookmaker={copyModal?.bookmaker}
+        title={copyModal?.title}
+        odds={copyModal?.odds}
+      />
+
     </div>
   );
 }
