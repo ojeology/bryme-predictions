@@ -1,0 +1,535 @@
+{
+ "capturedAt": "2026-12-26T17:14:54.727Z",
+ "books": {
+  "22bet": {
+   "url": "https://22bet.ng/",
+   "title": "Access to website is restricted",
+   "body": "Access to this website is prohibited in the USA.\nUS\nYour IP:\n135.119.237.71",
+   "calls": [
+    {
+     "url": "https://22bet.ng/hd-api/external/apps/a1047eab1035d58682a53557e0b2a75edbfd15fd/api.js",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://22bet.ng/fatman-api/74162a95d23a02bac074394343090fbdfdd05de1/ab.json",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"state\":[]}"
+    },
+    {
+     "url": "https://22bet.ng/hd-api/external/assets/hdf.js",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://22bet.ng/captcha-api/assets/hunt-captcha.js",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://22bet.ng/translation-api/by-lang/en",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://22bet.ng/fatman-api/74162a95d23a02bac074394343090fbdfdd05de1/event.json",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"sw\":412,\"sh\":900,\"e\":10273,\"sids\":[]}"
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this softwa",
+     "length": 444534
+    },
+    {
+     "url": "https://22bet.ng/fatman-api/74162a95d23a02bac074394343090fbdfdd05de1/event.json",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"sw\":412,\"sh\":900,\"u\":0,\"e\":5159,\"m\":{\"i1\":1,\"i2\":153},\"sids\":[]}"
+    },
+    {
+     "url": "https://tm.ads.sportradar.com/dist/tag-manager.js?id=STM-AAAAAL",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "(function (window) {\n\n\nconst VariablesConfig = [ { name:\"srt\",\n    value:{ trackerName:\"_srt_argus\" } },\n  { name:\"srtm\",\n    value:{ config:\"STM-AAAAAL\",\n      affiliateId:\"1083\",\n      affiliateType:\"advertiser\" } },\n  { name:\"eventExecutionOptions\",\n    value:{ denyList:[  ] } },\n  { name:\"retargetingOptions\",\n    value:{ restrictions:[ { key:\"sport\",\n          whiteList:[ \"soccer\",\n           ",
+     "length": 334885
+    },
+    {
+     "url": "https://t.co/1/i/adsct?bci=4&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26800%26600%264%2624%26800%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c3059ab3-a98e-4d74-b4a1-53e9cc0b67be&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5db27d04-81fc-4973-8587-e94aa7cd32b2&tw_document_href=https%3A%2F%2F22bet.ng%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798305269972-905850655&tw_session_start=1&twpid=tw.1798305269972.888708782601525661&txn_id=o775h&type=javascript&version=2.4.15",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://analytics.twitter.com/1/i/adsct?bci=4&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26800%26600%264%2624%26800%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c3059ab3-a98e-4d74-b4a1-53e9cc0b67be&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5db27d04-81fc-4973-8587-e94aa7cd32b2&tw_document_href=https%3A%2F%2F22bet.ng%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798305269972-905850655&tw_session_start=1&twpid=tw.1798305269972.888708782601525661&txn_id=o775h&type=javascript&version=2.4.15",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://analytics.ahrefs.com/api/event",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"n\":\"pageview\",\"u\":\"https://22bet.ng/\",\"tv\":\"1.2.0\",\"l\":[\"en-US\",\"en\"],\"k\":\"xp2zVgw+Jxjo82Gjau3LNQ\",\"r\":null,\"sw\":800,\"sh\":600,\"sr\":1,\"t\":\"Access to website is restricted\"}"
+    },
+    {
+     "url": "https://tracker.ads.sportradar.com/dist/tracker.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/*! For license information please see tracker.js.LICENSE.txt */\nvar _ads;!function(){var t={137:function(t,e){\"use strict\";function n(t,e){(null==e||e>t.length)&&(e=t.length);for(var n=0,o=new Array(e);n<e;n++)o[n]=t[n];return o}Object.defineProperty(e,\"__esModule\",{value:!0}),e.default=function t(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(arguments.length>1)return Promi",
+     "length": 28081
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/16941684389/?random=1798305270667&cv=11&fst=1798305270667&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9227074352za20ozb812396281zd812396281xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~121399757~123322203~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F22bet.ng%2F&rcb=10&frm=0&tiba=Access%20to%20website%20is%20restricted&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1070382925.1798305270&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+     "method": "POST",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16941684389/?random=1798305270667&cv=11&fst=1798305270667&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9227074352za20ozb812396281zd812396281xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~121399757~123322203~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F22bet.ng%2F&rcb=10&frm=0&tiba=Access%20to%20website%20is%20restricted&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1070382925.1798305270&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://www.google.com/pagead/1p-user-list/16941684389/?random=1798305270667&cv=11&fst=1798304400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9227074352za20ozb812396281zd812396281xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~121399757~123322203~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F22bet.ng%2F&rcb=10&frm=0&tiba=Access%20to%20website%20is%20restricted&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1070382925.1798305270&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&is_vtc=1&cid=CAQS4QEAogo4deimjtWrmQb_1Ba1E_jz0xf_KfuqIXSsQneF_nC7NZuHBcfhim5WLtnQ2lGwj_OEYtcSDjtJ7IpLI_B4GeWrjc89mxckyg2z6Kx9TF0zI-NLgVczxEzdR0nQNgQ1repkKfHvbr48zkF0Yyt8qvQa8IrKeY9PcPkgYP2gVDWbVPU5AD410jx8RMf8ctcURasg9EwlHFu5JBUVfxER4fS_ldc67bW2venURA8Skdp57JKmx3wGUymZQyH-A9GSrwNxK60Itxgrvvsh_EFpW_H8MSKKTxJJoq7UAaEGfWE&random=3595156631&rmt_tld=0&ipr=y",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://16036416.fls.doubleclick.net/activityi;src=16036416;type=invmedia;cat=pagev0;rcb=2;ord=9231076817892;npa=0;auiddc=1070382925.1798305270;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9235510715z8812396281za20gzb812396281zd812396281xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385423~121399757~123322203~125040403~125040411;epver=2;dc_random=1798305270_qpSgsUS-EAXrfwAa-_o2IXzItV6vdl7Qhw;_dc_test=1;~oref=https%3A%2F%2F22bet.ng%2F?",
+     "method": "GET",
+     "status": 302,
+     "body": null
+    },
+    {
+     "url": "https://16036416.fls.doubleclick.net/activityi;dc_pre=CIbU-pbJ8ZgDFXA0iAkdUVMgpw;src=16036416;type=invmedia;cat=pagev0;rcb=2;ord=9231076817892;npa=0;auiddc=1070382925.1798305270;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9235510715z8812396281za20gzb812396281zd812396281xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385423~121399757~123322203~125040403~125040411;epver=2;dc_random=1798305270_qpSgsUS-EAXrfwAa-_o2IXzItV6vdl7Qhw;_dc_test=1;~oref=https%3A%2F%2F22bet.ng%2F?",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://a.sportradarserving.com/pixel?type=js&aid=1083&id=1463",
+     "method": "GET",
+     "status": 302,
+     "body": null
+    },
+    {
+     "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CIbU-pbJ8ZgDFXA0iAkdUVMgpw;src=16036416;type=invmedia;cat=pagev0;rcb=2;ord=9231076817892;npa=0;auiddc=*;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9235510715z8812396281za20gzb812396281zd812396281xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~120213116~120385423~121399757~123322203~125040403~125040411;epver=2;dc_random=1798305270_qpSgsUS-EAXrfwAa-_o2IXzItV6vdl7Qhw;_dc_test=1;~oref=https%3A%2F%2F22bet.ng%2F",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-P3NVEEM8WD&gtm=45je6cg1v870050480za20ozb812396281zd812396281xf1&_p=1798305269685&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&cid=1126586760.1798305271&frm=0&pscdl=noapi&rcb=4&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385423~124896444~125040403~125040411&sid=1798305270&sct=1&seg=0&dl=https%3A%2F%2F22bet.ng%2F&dt=Access%20to%20website%20is%20restricted&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2692",
+     "method": "POST",
+     "status": 204,
+     "body": null
+    },
+    {
+     "url": "https://ad.doubleclick.net/activity;src=16036416;type=invmedia;cat=pagev0;rcb=2;ord=9231076817892;npa=0;auiddc=1070382925.1798305270;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9235510715z8812396281za20gzb812396281zd812396281xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~120213116~120385423~121399757~123322203~125040403~125040411;epver=2;dc_random=1798305270_qpSgsUS-EAXrfwAa-_o2IXzItV6vdl7Qhw;~oref=https%3A%2F%2F22bet.ng%2F?",
+     "method": "POST",
+     "status": 302,
+     "body": null
+    },
+    {
+     "url": "https://tracker.ads.sportradar.com/dist//sp-3.8.0.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/*! For license information please see sp-3.8.0.js.LICENSE.txt */\n\"use strict\";!function(){function e(e,n){var t,o={};for(t in e)Object.prototype.hasOwnProperty.call(e,t)&&0>n.indexOf(t)&&(o[t]=e[t]);if(null!=e&&\"function\"==typeof Object.getOwnPropertySymbols){var r=0;for(t=Object.getOwnPropertySymbols(e);r<t.length;r++)0>n.indexOf(t[r])&&Object.prototype.propertyIsEnumerable.call(e,t[r])&&(o[t[r]",
+     "length": 74143
+    },
+    {
+     "url": "https://www.google.com/gmp/conversion/_dc_unique_id=6499721764573903601;_dc_ptd=ChAIgOi92QYQ_-q-143FmahXEh8ARGzIetjoTAJGWVZE6D4D6FjkDbML8XJmc8YoNC8t;_dc_time=1798305270;cid=CAQS4QEAogo4dYOU4lTzYXodOE660xJxSroI-FwvxMI3v_esIGOb_uevLc0mx_L_GoDJqXzLEAGjUedhUPHn23QmX7O6ATJBQ176hRgE0ihjkwQIlKvCFyVQFlPHFe5CQap-RbpJeO2eAJGgtoK7nhKfZqjioJCU_fjXNeSj-YoWHCDlWKSyOeCHy47OrA-SW3MMC_uMb8lrrjBp7bO6IqWaOBRQcF9drQjPAxoocE8ji3sc_tw8_5xKkI2a9vnT0tMhHDMI-hTKkXY4I8a5lxC8DKnkSnAs2cP6lBMr2qpjGOAYBM8;eps=AHas8cC4Dn_muDzlJ0taHd-edmJ9cTbyC-yhzND0u2BnzKx0RsB243jFwpWaFJesy-NO0tKzmdJj1NnPD95ODadixJTp5-olW7avV6GyDNcLyiistw;src=16036416;type=invmedia;cat=pagev0;rcb=2;ord=9231076817892;npa=0;auiddc=1070382925.1798305270;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9235510715z8812396281za20gzb812396281zd812396281xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938465~115938469~120213116~120385423~121399757~123322203~125040403~125040411;epver=2;dc_random=1798305270_qpSgsUS-EAXrfwAa-_o2IXzItV6vdl7Qhw;~oref=https%3A%2F%2F22bet.ng%2F?",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://www.facebook.com/tr/?id=1970294057196667&ev=PageView&dl=https%3A%2F%2F22bet.ng%2F&rl=&if=false&ts=1798305271068&iw=false&sw=800&sh=600&udwv[ph][0][v]=f498f9a420ef724ac6e4c3b956ba6597d5e4acceb015d80cefbea749acbd963b&udwv[ph][0][s]=1&v=2.9.451&r=stable&ec=0&o=14366&aems=0%3B0&fbp=fb.1.1798305271063.818800465658193851&ler=empty&cdl=API_unavailable&pmd[title]=Access%20to%20website%20is%20restricted&pmd[locale]=en&pmd[description]=&plt=1469.7000000000116&iss=1&imft=1&tz=0&it=1798305270609&coo=false&expv2[0]=pl0&expv2[1]=el3&expv2[2]=bc1&expv2[3]=ra2&expv2[4]=rp2&expv2[5]=ct2&expv2[6]=hf1&expv2[7]=md1&expv2[8]=ot1&expv2[9]=hv1&expv2[10]=rh0&expv2[11]=ah0&expv2[12]=nv0&rqm=GET",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://www.facebook.com/tr/?id=3410492689133530&ev=PageView&dl=https%3A%2F%2F22bet.ng%2F&rl=&if=false&ts=1798305271102&iw=false&sw=800&sh=600&v=2.9.451&r=stable&ec=0&o=28&ler=empty&cdl=API_unavailable&it=1798305270609&coo=false&expv2[0]=pl0&expv2[1]=el3&expv2[2]=bc1&expv2[3]=ra2&expv2[4]=rp2&expv2[5]=ct2&expv2[6]=hf1&expv2[7]=mt1&expv2[8]=md1&expv2[9]=ot1&expv2[10]=hv1&expv2[11]=rh0&expv2[12]=ah0&expv2[13]=nv0&rqm=GET",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://ps.eyeota.net/match?bid=d9gd6vu&uid=c88713bcbd0d5418c2085953eb6dab2f&gdpr=1&gdpr_consent=",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=dabca38949e97606d561376f864603d44308e0109d34ae3d9a937a9e3051395e791426b5417dce21&_=2",
+     "method": "GET",
+     "status": 307,
+     "body": null
+    },
+    {
+     "url": "https://a.sportradarserving.com/ul_cb/pixel?type=js&aid=1083&id=1463",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://x.bidswitch.net/syncd?dsp_id=409&user_id=bfd68927-c7cb-4972-a0d2-1138979a9654&user_group=2&redir=%2F%2Fuse.sportradarserving.com%2Fbsw_sync%3Fbsw_uid%3D%24%7BBSW_UID%7D",
+     "method": "GET",
+     "status": 302,
+     "body": null
+    },
+    {
+     "url": "https://x.bidswitch.net/ul_cb/syncd?dsp_id=409&user_id=bfd68927-c7cb-4972-a0d2-1138979a9654&user_group=2&redir=%2F%2Fuse.sportradarserving.com%2Fbsw_sync%3Fbsw_uid%3D%24%7BBSW_UID%7D",
+     "method": "GET",
+     "status": 302,
+     "body": null
+    },
+    {
+     "url": "https://ad.360yield.com/match?publisher_dsp_id=191&external_user_id=100e23f3-4265-4ced-a94f-eff1037ff92b&gdpr=&gdpr_consent=",
+     "method": "GET",
+     "status": 302,
+     "body": null
+    },
+    {
+     "url": "https://ad.360yield.com/ul_cb/match?publisher_dsp_id=191&external_user_id=100e23f3-4265-4ced-a94f-eff1037ff92b&gdpr=&gdpr_consent=",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://use.sportradarserving.com/bsw_sync?bsw_uid=100e23f3-4265-4ced-a94f-eff1037ff92b",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://track.trackingtraffo.com/pixel/js?auth=wxjuxb8e&event=visit&uid=undefined&tid={TRANSACTION_ID}&cur={CURRENCY}&amount={DEPOSIT}",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://track.trackingtraffo.com/pixel?auth=wxjuxb8e&event=visit&uid=undefined&tid=%7BTRANSACTION_ID%7D&cur=%7BCURRENCY%7D&amount=%7BDEPOSIT%7D&site=22bet.ng&ln=en-US",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-P3NVEEM8WD&gtm=45je6cg1v870050480za20gzb812396281zd812396281xf1&_p=1798305269685&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAGQC&ae=a&cid=1126586760.1798305271&frm=0&pscdl=noapi&rcb=4&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616985~115938465~115938468~120213116~120385423~124896444~125040403~125040411&sid=1798305270&sct=1&seg=0&dl=https%3A%2F%2F22bet.ng%2F&dt=Access%20to%20website%20is%20restricted&en=scroll&epn.percent_scrolled=90&_et=12&tfd=7709",
+     "method": "POST",
+     "status": 204,
+     "body": null
+    },
+    {
+     "url": "https://t.co/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26800%26600%264%2624%26800%26600%260%26na%261&eci=2&event_id=f180c54d-55fd-48a0-9991-e04436018ad1&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5db27d04-81fc-4973-8587-e94aa7cd32b2&tw_document_href=https%3A%2F%2F22bet.ng%2F&tw_engaged_ms=10001&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798305269972-905850655&twpid=tw.1798305269972.888708782601525661&txn_id=o775h&type=javascript&version=2.4.15",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26800%26600%264%2624%26800%26600%260%26na%261&eci=2&event_id=f180c54d-55fd-48a0-9991-e04436018ad1&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5db27d04-81fc-4973-8587-e94aa7cd32b2&tw_document_href=https%3A%2F%2F22bet.ng%2F&tw_engaged_ms=10001&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1798305269972-905850655&twpid=tw.1798305269972.888708782601525661&txn_id=o775h&type=javascript&version=2.4.15",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    }
+   ],
+   "withPrices": [
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this softwa",
+     "length": 444534
+    },
+    {
+     "url": "https://tm.ads.sportradar.com/dist/tag-manager.js?id=STM-AAAAAL",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "(function (window) {\n\n\nconst VariablesConfig = [ { name:\"srt\",\n    value:{ trackerName:\"_srt_argus\" } },\n  { name:\"srtm\",\n    value:{ config:\"STM-AAAAAL\",\n      affiliateId:\"1083\",\n      affiliateType:\"advertiser\" } },\n  { name:\"eventExecutionOptions\",\n    value:{ denyList:[  ] } },\n  { name:\"retargetingOptions\",\n    value:{ restrictions:[ { key:\"sport\",\n          whiteList:[ \"soccer\",\n           ",
+     "length": 334885
+    },
+    {
+     "url": "https://tracker.ads.sportradar.com/dist/tracker.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/*! For license information please see tracker.js.LICENSE.txt */\nvar _ads;!function(){var t={137:function(t,e){\"use strict\";function n(t,e){(null==e||e>t.length)&&(e=t.length);for(var n=0,o=new Array(e);n<e;n++)o[n]=t[n];return o}Object.defineProperty(e,\"__esModule\",{value:!0}),e.default=function t(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(arguments.length>1)return Promi",
+     "length": 28081
+    },
+    {
+     "url": "https://tracker.ads.sportradar.com/dist//sp-3.8.0.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/*! For license information please see sp-3.8.0.js.LICENSE.txt */\n\"use strict\";!function(){function e(e,n){var t,o={};for(t in e)Object.prototype.hasOwnProperty.call(e,t)&&0>n.indexOf(t)&&(o[t]=e[t]);if(null!=e&&\"function\"==typeof Object.getOwnPropertySymbols){var r=0;for(t=Object.getOwnPropertySymbols(e);r<t.length;r++)0>n.indexOf(t[r])&&Object.prototype.propertyIsEnumerable.call(e,t[r])&&(o[t[r]",
+     "length": 74143
+    }
+   ]
+  },
+  "1xbet": {
+   "url": "https://1xbet.ng/",
+   "title": "1xbet Nigeria",
+   "body": "Access denied!\n\nThis website is not available in your country.\n\nUS\n135.119.237.71\n08000077777\ninfo-en@1xbet-team.com",
+   "calls": [
+    {
+     "url": "https://1xbet.ng/bff-api/config/group/get?groups=b.core,d.core,r.reg&lang=en&d=1xbet.ng&g=US&p=412",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "{\"-1000\":159,\"-1001\":412,\"-1002\":{\"icons\":\"1.0.1209\",\"ui\":\"3.3.523\",\"iconsV2\":1},\"-1004\":{\"id\":\"en\",\"title\":\"English\",\"code\":\"en\",\"locale\":\"en_GB\"},\"-1005\":{\"1\":\"dictionaries\\/main\\/en\\/dictionary_c8367bb5f711ca955ef903eb1697d0d8.json\",\"2\":\"dictionaries\\/office\\/en\\/dictionary_7cb027c9a715291ef98310a6e4fce57e.json\",\"3\":\"dictionaries\\/v3_main\\/en\\/dictionary_2490ef21aae54daa34684c85622b7353.json\",\"",
+     "length": 30043
+    },
+    {
+     "url": "https://1xbet.ng/bff-api/config/group/get?groups=d.customize&lang=en&d=1xbet.ng&g=US&p=412",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://1xbet.ng/bff-api/config/group/get?groups=d.technical,d.global&lang=en&d=1xbet.ng&g=US&p=412",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://1xbet.ng/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/fc",
+     "method": "POST",
+     "status": 204,
+     "body": null
+    },
+    {
+     "url": "https://1xbet.ng/genfiles/event-logos/favicon/dcb250626f322875361f882061381008_100.png",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://1xbet.ng/genfiles/event-logos/favicon/dcb250626f322875361f882061381008_100.png",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://1xbet.ng/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/ab.json",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"w\":55,\"state\":[]}"
+    },
+    {
+     "url": "https://1xbet.ng/analytics-module-api/v1/analytics?projectId=412&domain=1xbet.ng&country=us",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://1xbet.ng/bff-api/config/v2/contacts.json?lang=en&country=153&isVipUser=false&d=1xbet.ng&g=US&p=412",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://1xbet.ng/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/event.json",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"w\":55,\"sw\":412,\"sh\":900,\"e\":10273,\"sids\":[]}"
+    },
+    {
+     "url": "https://1xbet.ng/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/event.json",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"w\":55,\"sw\":412,\"sh\":900,\"e\":11054,\"m\":{\"s1\":\"29069995-7b16-4a43-85e5-35b71a7648f2\"},\"sids\":[]}"
+    },
+    {
+     "url": "https://1xbet.ng/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/event.json",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"w\":55,\"sw\":412,\"sh\":900,\"e\":1193,\"m\":{\"i1\":153,\"s1\":\"en\"},\"sids\":[]}"
+    },
+    {
+     "url": "https://1xbet.ng/bff-api/config/group/get?groups=d.popup&lang=en&d=1xbet.ng&g=US&p=412",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this softwa",
+     "length": 444534
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=DBVH6J3C77U73SF6C4SG&lib=ttq",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-7JGWL9SV66&gtm=45je6cg1v897130004za200zb9218447135zd9218447135xf1&_p=1798305285703&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1256647989&_eu=AAAAAGQC&cid=1821555459.1798305286&frm=0&pscdl=noapi&rcb=7&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~125040403~125040411&sid=1798305285&sct=1&seg=0&dl=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&dt=1xbet%20Nigeria&en=geoblock_call&_ee=1&ep.optimize_id=GTM-5R4MT54&epn.countryId=153&ep.languageId=en&_et=1&upn.ref_id=159&tfd=4185",
+     "method": "POST",
+     "status": 204,
+     "body": null
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-7JGWL9SV66&gtm=45je6cg1v897130004za208zb9218447135zd9218447135xf1&_p=1798305285703&em=tv.1~em.ODS1igyfeIhzOTHENqwIfH1sb8t0oxg8FT6iY2YCmeo&emd=tvd.1~i1.fem.ma.r22.n22.lA.s!b64!I19fVEVDSE5JQ0FMX1BBR0VTX0FQUF9fPi5kZWZhdWx0LWxheW91dC1jb250YWluZXI&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1256647989&_eu=AAAAAGAC&cid=1821555459.1798305286&ec_mode=a&frm=0&pscdl=noapi&rcb=7&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~125040403~125040411&sid=1798305285&sct=1&seg=0&dl=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&dt=1xbet%20Nigeria&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.optimize_id=GTM-5R4MT54&tfd=4186",
+     "method": "POST",
+     "status": 204,
+     "body": null
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/16558231032/?random=1798305286132&cv=11&fst=1798305286132&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v9191709615z89218447135za20gzb9218447135zd9218447135xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~123322201~124896444~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&rcb=14&frm=0&tiba=1xbet%20Nigeria&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1207290192.1798305286&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&_tu=CA&ept=68&gcp=5",
+     "method": "POST",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16558231032/?random=1798305286132&cv=11&fst=1798305286132&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v9191709615z89218447135za20gzb9218447135zd9218447135xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~123322201~124896444~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&rcb=14&frm=0&tiba=1xbet%20Nigeria&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1207290192.1798305286&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&_tu=CA&ept=9",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/16558231032/?random=1798305286106&cv=11&fst=1798305286106&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9191709615za20ozb9218447135zd9218447135xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~123322201~124896444~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&rcb=14&frm=0&tiba=1xbet%20Nigeria&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1207290192.1798305286&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+     "method": "POST",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16558231032/?random=1798305286106&cv=11&fst=1798305286106&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9191709615za20ozb9218447135zd9218447135xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~123322201~124896444~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&rcb=14&frm=0&tiba=1xbet%20Nigeria&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1207290192.1798305286&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://connect.facebook.net/signals/config/1286677219560573?v=2.9.451&r=stable&domain=1xbet.ng&optin_meta_enabled_capi=true&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this softwa",
+     "length": 652753
+    },
+    {
+     "url": "https://www.google.com/pagead/1p-user-list/16558231032/?random=1798305286132&cv=11&fst=1798304400000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45be6cg1v9191709615z89218447135za20gzb9218447135zd9218447135xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~123322201~124896444~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&rcb=14&frm=0&tiba=1xbet%20Nigeria&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1207290192.1798305286&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&_tu=CA&ept=9&is_vtc=1&cid=CAQS4QEAogo4ddAI3EHfK4w1r5zbmbGHgZAYRFF1IX4dPXJrawD-FpnZjaaNpATN3b5l0IbDj4gzncjMw7KqlkdkHBJEowxWbaAgj8pMGuL98TnACVfZuYh45hko55Efn6b3SDYohsPzF9q044_k5KOcrB_tWiVR7sz2tD8JL-nYoMyh649uD3DQVGhy60wpEUn8-Q43o6IFfDTugY7Xcf-j1-76D0FIS-LvohxYuCEI0yCPu3ief_82S-1DmMgtSMDDyGUyGdOZmZ2Rb_FicOYcKMV0gJIspNaYTEZvWkMTA1XoUII&random=1071681206&rmt_tld=0&ipr=y",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://www.google.com/pagead/1p-user-list/16558231032/?random=1798305286106&cv=11&fst=1798304400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9191709615za20ozb9218447135zd9218447135xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~123322201~124896444~125040403~125040411&u_w=800&u_h=600&url=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&rcb=14&frm=0&tiba=1xbet%20Nigeria&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1207290192.1798305286&uaa=&uab=&uafvl=&uamb=0&uam=&uap=&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&is_vtc=1&cid=CAQS4QEAogo4dcQehOsIxEIsc04lveXfWEh6eT8Sv4zzQ7OprfrMu5Svq3QB3Zk56iKj4sWsGSftebtNuMLP57Oj3Mi0vL4skoDTV2Fk5jsGQKacQ8z1TarP4sglHZN1boBLCHLwnmYDuQDThPlygRWoura_0gn0xJ9-8mZiMeKJmMG31v2bHtwJTUzCCBaei0fQp7uLwitXzWz9CG4WKcYaWnSKaRE5NvmsdcYLq9vlQQg7thKwjbbqgz25ZQ2q8s-0mzQ1CDtiU2JJXLqFMv1I8MXPXyFHfJN9gYuPaTnY0DW2rgU&random=1650674376&rmt_tld=0&ipr=y",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://www.facebook.com/tr/?id=1286677219560573&ev=PageView&dl=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&rl=&if=false&ts=1798305286289&iw=false&sw=800&sh=600&v=2.9.451&r=stable&a=tmSimo-GTM-WebTemplate-2.0.8-fcg&ec=0&o=12318&aems=0%3B0&fbp=fb.1.1798305286278.91155742167474606&eid=ob3_plugin-set_bf07dc7eb0bc81a124150f3661a04fcbdf6257c31eb8074518208f5c38a82acb&ler=empty&cdl=API_unavailable&pmd[title]=1xbet%20Nigeria&plt=889.3999999999942&iss=1&ss=%7B%22page_title%22%3A%5B%7B%22rid%22%3A%221484024900557986%22%2C%22v%22%3A%5B%221xbet%20Nigeria%22%5D%7D%2C%7B%22rid%22%3A%221864962734736476%22%2C%22v%22%3A%5B%22Access%20denied!%22%5D%7D%5D%7D&imft=1&tz=0&it=1798305286040&coo=false&tm=1&cf=1&expv2[0]=pl1&expv2[1]=el3&expv2[2]=bc1&expv2[3]=ra2&expv2[4]=rp2&expv2[5]=im0&expv2[6]=hf0&expv2[7]=md1&expv2[8]=ot1&expv2[9]=hv1&expv2[10]=rh0&expv2[11]=ah0&expv2[12]=nv1&rqm=GET",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://tm.ads.sportradar.com/dist/tag-manager.js?id=STM-AAAAB9",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "var _ads=function(t){function e(e){for(var n,o,i=e[0],u=e[1],a=0,f=[];a<i.length;a++)o=i[a],Object.prototype.hasOwnProperty.call(r,o)&&r[o]&&f.push(r[o][0]),r[o]=0;for(n in u)Object.prototype.hasOwnProperty.call(u,n)&&(t[n]=u[n]);for(c&&c(e);f.length;)f.shift()()}var n={},r={0:0};function o(e){if(n[e])return n[e].exports;var r=n[e]={i:e,l:!1,exports:{}};return t[e].call(r.exports,r,r.exports,o),r.",
+     "length": 196647
+    },
+    {
+     "url": "https://capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://mpc-prod-24-s6uit34pua-uw.a.run.app/events?cee=no",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"page_title\\\":[{\\\"rid\\\":\\\"1484024900557986\\\",\\\"v\\\":[\\\"1xbet Nigeria\\\"]},{\\\"rid\\\":\\\"1864962734736476\\\",\\\"v\\\":[\\\"Access denied!\\\"]}]}\","
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"event\":\"LandingPageView\",\"event_id\":\"\",\"message_id\":\"messageId-1798305286391-9117077174729-DBVH6J3C77U73SF6C4SG\",\"is_onsite\":false,\"timestamp\":\"2026-12-26T17:14:46.391Z\",\"context\":{\"ad\":{\"sdk_env\":\""
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"event_id\":\"\",\"message_id\":\"messageId-1798305286723-2432737680616\",\"is_onsite\":false,\"timestamp\":\"2026-12-26T17:14:46.723Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "method": "POST",
+     "status": 200,
+     "body": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1798305286388-7993154597929-DBVH6J3C77U73SF6C4SG\",\"is_onsite\":false,\"timestamp\":\"2026-12-26T17:14:46.388Z\",\"context\":{\"ad\":{\"sdk_env\":\"externa"
+    },
+    {
+     "url": "https://mc.yandex.com/metrika/match.html",
+     "method": "GET",
+     "status": 200,
+     "body": null
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-7JGWL9SV66&gtm=45je6cg1v897130004za200zb9218447135zd9218447135xf1&_p=1798305285703&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1256647989&_eu=AEAAAGQC&ae=a&cid=1821555459.1798305286&frm=0&pscdl=noapi&rcb=7&sr=800x600&uaa=&uab=&uafvl=&uam=&uamb=0&uap=&uapv=&uaw=0&ul=en-us&gaf=2&_s=3&tag_exp=115616986~115938466~115938469~119404696~120213116~120385422~125040403~125040411&sid=1798305285&sct=1&seg=0&dl=https%3A%2F%2F1xbet.ng%2Fen%2Fblock&dt=1xbet%20Nigeria&en=scroll&ep.optimize_id=GTM-5R4MT54&epn.percent_scrolled=90&_et=52&tfd=9237",
+     "method": "POST",
+     "status": 204,
+     "body": null
+    }
+   ],
+   "withPrices": [
+    {
+     "url": "https://1xbet.ng/bff-api/config/group/get?groups=b.core,d.core,r.reg&lang=en&d=1xbet.ng&g=US&p=412",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "{\"-1000\":159,\"-1001\":412,\"-1002\":{\"icons\":\"1.0.1209\",\"ui\":\"3.3.523\",\"iconsV2\":1},\"-1004\":{\"id\":\"en\",\"title\":\"English\",\"code\":\"en\",\"locale\":\"en_GB\"},\"-1005\":{\"1\":\"dictionaries\\/main\\/en\\/dictionary_c8367bb5f711ca955ef903eb1697d0d8.json\",\"2\":\"dictionaries\\/office\\/en\\/dictionary_7cb027c9a715291ef98310a6e4fce57e.json\",\"3\":\"dictionaries\\/v3_main\\/en\\/dictionary_2490ef21aae54daa34684c85622b7353.json\",\"",
+     "length": 30043
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this softwa",
+     "length": 444534
+    },
+    {
+     "url": "https://connect.facebook.net/signals/config/1286677219560573?v=2.9.451&r=stable&domain=1xbet.ng&optin_meta_enabled_capi=true&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this softwa",
+     "length": 652753
+    },
+    {
+     "url": "https://tm.ads.sportradar.com/dist/tag-manager.js?id=STM-AAAAB9",
+     "method": "GET",
+     "status": 200,
+     "body": null,
+     "snippet": "var _ads=function(t){function e(e){for(var n,o,i=e[0],u=e[1],a=0,f=[];a<i.length;a++)o=i[a],Object.prototype.hasOwnProperty.call(r,o)&&r[o]&&f.push(r[o][0]),r[o]=0;for(n in u)Object.prototype.hasOwnProperty.call(u,n)&&(t[n]=u[n]);for(c&&c(e);f.length;)f.shift()()}var n={},r={0:0};function o(e){if(n[e])return n[e].exports;var r=n[e]={i:e,l:!1,exports:{}};return t[e].call(r.exports,r,r.exports,o),r.",
+     "length": 196647
+    }
+   ]
+  }
+ }
+}
